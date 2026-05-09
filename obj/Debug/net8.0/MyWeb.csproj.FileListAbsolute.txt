@@ -28,3 +28,4 @@
 /Development/dotnet/MyWeb/obj/Debug/net8.0/MyWeb.pdb
 /Development/dotnet/MyWeb/obj/Debug/net8.0/MyWeb.genruntimeconfig.cache
 /Development/dotnet/MyWeb/obj/Debug/net8.0/ref/MyWeb.dll
+/Development/dotnet/MyWeb/obj/Debug/net8.0/MyWeb.sourcelink.json
