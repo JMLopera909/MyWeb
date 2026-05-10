@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 namespace MyApp.Controllers;
 
-public class SobreMiController : Controller
+public class ProyectosController : Controller
 {
     public IActionResult Index()
     {
