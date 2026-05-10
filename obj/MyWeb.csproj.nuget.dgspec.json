@@ -10,11 +10,11 @@
         "projectUniqueName": "/Development/dotnet/MyWeb/MyWeb.csproj",
         "projectName": "MyWeb",
         "projectPath": "/Development/dotnet/MyWeb/MyWeb.csproj",
-        "packagesPath": "/root/.nuget/packages/",
+        "packagesPath": "/home/juanmalopera09/.nuget/packages/",
         "outputPath": "/Development/dotnet/MyWeb/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/root/.nuget/NuGet/NuGet.Config"
+          "/home/juanmalopera09/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
