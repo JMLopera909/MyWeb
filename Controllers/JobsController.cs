@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 namespace MyApp.Controllers;
 
-public class LaboralController : Controller
+public class JobsController : Controller
 {
     public IActionResult Index()
     {

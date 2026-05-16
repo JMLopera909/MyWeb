@@ -22,7 +22,7 @@ namespace MyWeb.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("MyWeb.Models.Proyecto", b =>
+            modelBuilder.Entity("MyWeb.Models.Project", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -30,24 +30,24 @@ namespace MyWeb.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("Descripcion")
-                        .IsRequired()
-                        .HasColumnType("text");
-
-                    b.Property<DateTime>("FechaCreación")
+                    b.Property<DateTime>("ProjectCreationDate")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<string>("GitHubUrl")
+                    b.Property<string>("ProjectDescription")
                         .IsRequired()
                         .HasColumnType("text");
 
-                    b.Property<string>("Nombre")
+                    b.Property<string>("ProjectGitHubUrl")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("ProjectName")
                         .IsRequired()
                         .HasColumnType("text");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Proyectos");
+                    b.ToTable("Projects");
                 });
 #pragma warning restore 612, 618
         }

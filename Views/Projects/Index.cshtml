@@ -1,0 +1,20 @@
+@model List<MyWeb.Models.Project>
+
+@{
+    ViewData["Title"] = "Proyectos";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>En esta sección encontrarás información sobre los proyectos en los que he trabajado, tanto académicos como personales.<br/>
+Aquí podrás conocer los detalles de cada proyecto, las tecnologías utilizadas y los resultados obtenidos.</p>
+
+@foreach (var project in Model)
+{
+    <div class="project">
+        <h2>@project.ProjectName</h2>
+        <p><strong>Descripción:</strong> @project.ProjectDescription</p>
+        <p><strong>Fecha de Creación:</strong> @project.ProjectCreationDate.ToString("dd/MM/yyyy")</p>
+        <p><strong>URL de GitHub:</strong> <a href="@project.ProjectGitHubUrl" target="_blank">@project.ProjectGitHubUrl</a></p>
+    </div>
+}

@@ -9,5 +9,5 @@ public class ApplicationDbContext : DbContext
     {
     }
 
-    public DbSet<Proyecto> Proyectos { get; set; }
+    public DbSet<Project> Projects { get; set; }
 }

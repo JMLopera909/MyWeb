@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 namespace MyApp.Controllers;
 
-public class ContactoController : Controller
+public class ContactController : Controller
 {
     public IActionResult Index()
     {
