@@ -1,0 +1,28 @@
+@model MyWeb.ViewModels.ProjectFormViewModel
+
+<h1>Crear Proyecto</h1>
+
+<form>
+
+    <div>
+        <label asp-for="ProjectName"></label>
+        <input asp-for="ProjectName"/>
+        <span asp-validation-for="ProjectName"></span>
+    </div>
+
+    <div>
+        <label asp-for="ProjectDescription"></label>
+        <input asp-for="ProjectDescription"/>
+        <span asp-validation-for="ProjectDescription"></span>
+    </div>
+
+    <div>
+        <label asp-for="ProjectGitHubUrl"></label>
+        <input asp-for="ProjectGitHubUrl"/>
+        <span asp-validation-for="ProjectGitHubUrl"></span>
+    </div>
+
+    <button type="submit">
+        Save
+    </button>
+</form>

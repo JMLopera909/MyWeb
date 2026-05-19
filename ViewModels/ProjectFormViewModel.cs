@@ -6,13 +6,13 @@ public class ProjectFormViewModel
 {
     [Required]
     [StringLength(100)]
-    public string Nombre {get; set;} = string.Empty;
+    public string ProjectName {get; set;} = string.Empty;
 
     [Required]
     [StringLength(500)]
-    public string Descripcion {get; set; } = string.Empty;
+    public string ProjectDescription {get; set; } = string.Empty;
 
     [Url]
-    public string GitHubUrl {get; set;} = string.Empty;
+    public string ProjectGitHubUrl {get; set;} = string.Empty;
 }
 
